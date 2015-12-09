@@ -5,4 +5,4 @@
 4> [Scikit-learn Package] (https://github.com/scikit-learn/scikit-learn) <br />
 5> Classroom readings and discussions (Fall 2015, Social Media Mining, ILS-Z639)
 
-Permission taken from Professor to make our code public. Thank you, Professor [Muhammad M. Abdul-Mageed] (http://ella.slis.indiana.edu/~mabdulma/) for your guidance.
+Thank you, Professor [Muhammad M. Abdul-Mageed] (http://ella.slis.indiana.edu/~mabdulma/) for your guidance.
